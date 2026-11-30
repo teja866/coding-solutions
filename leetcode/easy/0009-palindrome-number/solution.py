@@ -1,4 +1,6 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        z=str(x)
-        return z==z[::-1]
+        x=str(x)
+        if x==x[::-1]:
+            return True
+        return False
