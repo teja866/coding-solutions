@@ -51,14 +51,16 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 
 **Language:** Python  
 **Runtime:** 0 ms  
-**Memory:** 19 MB  
-**Submitted:** 2026-11-30T06:49:38.162Z  
+**Memory:** 19.1 MB  
+**Submitted:** 2026-11-30T06:48:52.182Z  
 
 ```py
 class Solution:
     def isPalindrome(self, x: int) -> bool:
         x=str(x)
-        return (x==x[::-1])
+        if x==x[::-1]:
+            return True
+        return False
 ```
 
 ---
