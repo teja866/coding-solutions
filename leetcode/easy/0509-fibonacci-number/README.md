@@ -16,6 +16,8 @@ Given `n`, calculate `F(n)`.
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -52,17 +54,22 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 39 ms (beats 91.61%)  
-**Memory:** 18.9 MB (beats 98.18%)  
-**Submitted:** 2026-09-05T05:26:29.239Z  
+**Runtime:** 50 ms  
+**Memory:** 18.8 MB  
+**Submitted:** 2026-12-09T05:25:44.125Z  
 
 ```py
 class Solution:
     def fib(self, n: int) -> int:
-        a,b=0,1
-        for _ in range(n):
-            a,b=b,a+b
-        return a
+        if n<=1:
+            return n
+        prev1=1
+        prev2=0
+        for i in range(2,n+1):
+            curr=prev1+prev2
+            prev2=prev1
+            prev1=curr
+        return prev1
 ```
 
 ---
