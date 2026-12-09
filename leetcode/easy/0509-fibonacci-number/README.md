@@ -54,20 +54,22 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 50 ms (beats 48.58%)  
-**Memory:** 19.1 MB (beats 20.39%)  
-**Submitted:** 2026-12-09T05:27:17.240Z  
+**Runtime:** 44 ms (beats 83.23%)  
+**Memory:** 19 MB (beats 78.83%)  
+**Submitted:** 2026-12-09T05:25:48.751Z  
 
 ```py
 class Solution:
     def fib(self, n: int) -> int:
-        a=0
-        b=1
-        for i in range(n):
-            c=a+b
-            a=b
-            b=c
-        return a
+        if n<=1:
+            return n
+        prev1=1
+        prev2=0
+        for i in range(2,n+1):
+            curr=prev1+prev2
+            prev2=prev1
+            prev1=curr
+        return prev1
 ```
 
 ---
