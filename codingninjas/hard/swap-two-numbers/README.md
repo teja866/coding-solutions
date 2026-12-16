@@ -76,16 +76,17 @@ Time Limit: 1 sec
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T07:52:38.931Z  
+**Submitted:** 2026-12-16T07:54:17.059Z  
 
 ```py
 from typing import List
 
 def swapNumber(a:list,  b: list) -> None:
     # write your code here
-    temp=a[0]
-    a[0]=b[0]
-    b[0]=temp
+    temp=a
+    a=b
+    b=temp
+    return [a,b]
 ```
 
 ---
