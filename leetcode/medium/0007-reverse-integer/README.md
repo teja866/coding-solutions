@@ -10,6 +10,8 @@ Given a signed 32-bit integer `x`, return `x` *with its digits reversed*. If rev
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -38,29 +40,27 @@ Output: 21
 
  **Constraints:** 
 
-- -231 <= x <= 231 - 1
+- `-231 <= x <= 231 - 1`
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 45 ms (beats 63.47%)  
-**Memory:** 19 MB (beats 93.52%)  
-**Submitted:** 2026-09-03T07:34:53.498Z  
+**Runtime:** 0 ms  
+**Memory:** 19.2 MB  
+**Submitted:** 2026-12-16T15:03:22.621Z  
 
 ```py
 class Solution:
     def reverse(self, x: int) -> int:
         sign=-1 if x<0 else 1
         x=abs(x)
-        num=0
+        rev=0
         while x>0:
-            rem=x%10
-            num=num*10+rem
-            x=x//10
-        num*=sign
-        if num<-2**31 or num>2**31-1:
-            return 0
-        return num
+            digit=x%10
+            rev=rev*10+digit
+            x//=10
+        return sign*rev
+
 ```
 
 ---
