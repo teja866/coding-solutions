@@ -7,95 +7,35 @@
 # Check Prime
 Easy
 0/40
-Average time to solve is 14m
-Contributed by
-Sarthak
-258 upvotes
+69 upvotes
 ## Problem statement
 Send feedback
 
-A prime number is a positive integer that is divisible by exactly 2 integers, 1 and the number itself.
+Given an integer, check if it is prime or not. Return True if the number is prime, otherwise False.
 
-You are given a number ***'n'** *.
-
-Find out whether 'n' is prime or not.
-
- **Example :** ```
-Input: 'n' = 5
-
-Output: YES
-
-Explanation: 5 is only divisible by 1 and 5. 2, 3 and 4 do not divide 5.
+ **Note:** ```
+No need to print anything; it has already been handled.
 
 ```
 Detailed explanation (Input/output format, Notes, Images)
-##### Sample Input 1:
+##### Sample Input 1 :
 ```
-5
+7
 
 ```
-
-##### Sample Output 1:
+##### Sample Output 1 :
 ```
-YES
-
-```
-
-##### Explanation of sample input 1 :
-```
-5 is only divisible by 1 and 5. 2, 3 and 4 do not divide 5.
+ True
 
 ```
-
-##### Sample Input 2:
+##### Sample Input 2 :
 ```
-6
-
-```
-
-##### Sample Output 2:
-```
-NO
+15
 
 ```
-
-##### Explanation of sample input 2 :
+##### Sample Output 2 :
 ```
-6 is divisible by 1, 2, 3, and 6. Therefore it is not a prime number.
-Numbers having more than two factors are known as composite numbers.
-
-```
-
-##### Sample Input 3:
-```
-1
-
-```
-
-##### Sample Output 3:
-```
-NO
-
-```
-
-##### Explanation of sample input 3 :
-```
-1 is divisible only by 1, having only one factor. Therefore it is not a prime number.
-1 is neither a prime nor a composite number.
-
-```
-
-##### Expected time complexity :
-```
-The expected time complexity is O(sqrt('n')).
-
-```
-
-##### Constraints :
-```
-1 <= 'n' <= 10 ^ 9
-
-Time limit: 1 second
+ False
 
 ```
 
@@ -104,7 +44,7 @@ Time limit: 1 second
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T10:49:58.003Z  
+**Submitted:** 2026-12-17T10:52:05.815Z  
 
 ```py
 from typing import List
@@ -124,4 +64,4 @@ def printDivisors(n: int) -> List[int]:
 
 ---
 
-[View on Coding Ninjas](https://www.naukri.com/code360/problems/check-prime_11302365?interviewProblemRedirection=true&search=check%20pri&leftPanelTabValue=SUBMISSION)
+[View on Coding Ninjas](https://www.naukri.com/code360/problems/check-prime_624674?interviewProblemRedirection=true&search=check%20pri&leftPanelTabValue=SUBMISSION)
