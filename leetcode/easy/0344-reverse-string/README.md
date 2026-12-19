@@ -10,6 +10,8 @@ You must do this by modifying the input array in-place with `O(1)` extra memory.
 
  
 
+Original
+Python3
  **Example 1:** 
 
 ```
@@ -30,15 +32,15 @@ Output: ["h","a","n","n","a","H"]
 
  **Constraints:** 
 
-- 1 <= s.length <= 105
-- s[i] is a printable ascii character.
+- `1 <= s.length <= 105`
+- `s[i]` is a printable ascii character.
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 2 ms (beats 51.56%)  
-**Memory:** 23.5 MB (beats 46.11%)  
-**Submitted:** 2026-09-05T05:14:43.540Z  
+**Runtime:** 2 ms (beats 66.85%)  
+**Memory:** 23.4 MB (beats 69.32%)  
+**Submitted:** 2026-12-19T14:27:36.024Z  
 
 ```py
 class Solution:
