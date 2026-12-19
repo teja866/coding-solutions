@@ -50,20 +50,22 @@ Since an empty string reads the same forward and backward, it is a palindrome.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.1 MB  
-**Submitted:** 2026-12-19T14:59:39.054Z  
+**Runtime:** 13 ms (beats 12.40%)  
+**Memory:** 19.3 MB (beats 95.01%)  
+**Submitted:** 2026-12-19T14:59:44.076Z  
 
 ```py
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        s=s.replace(",","").replace(":","").replace(" ","").replace("!","").replace("@","").replace(".","").replace("$","").replace("%","").replace("&","").replace("/","").replace("?","").replace("#","").replace("*","").replace("^","").replace("(","").replace(")","").replace("_","").replace("-","")
-        s=s.lower()
-        n=len(s)
+        temp=""
+        for ch in s:
+            if ch.isalnum():
+                temp+=ch.lower()
+        n=len(temp)
         left=0
         right=n-1
         while left<right:
-            if s[left]!=s[right]:
+            if temp[left]!=temp[right]:
                 return False
             left+=1
             right-=1
