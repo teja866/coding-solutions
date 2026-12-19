@@ -4,7 +4,7 @@
 
 ## Problem
 
-The  **Fibonacci numbers**, commonly denoted `F(n)` form a sequence, called the  **Fibonacci sequence**, such that each number is the sum of the two preceding ones, starting from `0` and `1`. That is,
+The **Fibonacci numbers**, commonly denoted `F(n)` form a sequence, called the **Fibonacci sequence**, such that each number is the sum of the two preceding ones, starting from `0` and `1`. That is,
 
 ```
 F(0) = 0, F(1) = 1
@@ -49,27 +49,21 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 
  **Constraints:** 
 
-- 0 <= n <= 30
+- `0 <= n <= 30`
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 44 ms (beats 83.23%)  
-**Memory:** 19 MB (beats 78.83%)  
-**Submitted:** 2026-12-09T05:25:48.751Z  
+**Runtime:** 288 ms (beats 33.40%)  
+**Memory:** 19.1 MB (beats 45.62%)  
+**Submitted:** 2026-12-19T15:11:26.407Z  
 
 ```py
 class Solution:
     def fib(self, n: int) -> int:
         if n<=1:
             return n
-        prev1=1
-        prev2=0
-        for i in range(2,n+1):
-            curr=prev1+prev2
-            prev2=prev1
-            prev1=curr
-        return prev1
+        return self.fib(n-1)+self.fib(n-2)
 ```
 
 ---
