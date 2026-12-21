@@ -71,14 +71,14 @@ After $10$ seconds Chef is at $50$, and the bus is at $20 + 30 = 50$. They are a
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T14:56:45.311Z  
+**Submitted:** 2026-12-21T15:04:00.626Z  
 
 ```py
 # cook your dish here
 x,y,t,d=map(int,input().split())
-chef=x*t 
-bus=d+y*t  
-print("Yes" if chef>=bus else "No")
+c=x*t 
+b=d+y*t  
+print("Yes" if c>=b else "No")
 ```
 
 ---
