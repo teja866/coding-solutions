@@ -51,9 +51,9 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 65 ms (beats 59.44%)  
-**Memory:** 35 MB (beats 77.97%)  
-**Submitted:** 2026-12-29T05:21:25.245Z  
+**Runtime:** 67 ms (beats 58.86%)  
+**Memory:** 35.3 MB (beats 32.24%)  
+**Submitted:** 2026-12-29T05:34:40.149Z  
 
 ```py
 class Solution:
@@ -62,7 +62,7 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         """
         n=len(nums)
-        k=k%n
+        k%=n
         nums[:]=reversed(nums[:])
         nums[:k]=reversed(nums[:k])
         nums[k:n]=reversed(nums[k:n])
