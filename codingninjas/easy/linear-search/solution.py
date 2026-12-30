@@ -1,9 +1,11 @@
-from sys import stdin
+from os import *
+from sys import *
+from collections import *
+from math import *
 
-def linearSearch(arr, n, val) :
-    #write your code logic 
-    for i in range(n):
-        if arr[i]==val:
+def linearSearch(a, x):
+    # Write your code here.
+    for i in range(len(a)):
+        if a[i]==x:
             return i 
     return -1
-    pass
