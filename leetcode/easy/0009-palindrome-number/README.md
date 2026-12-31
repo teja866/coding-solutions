@@ -50,9 +50,9 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 10 ms (beats 88.55%)  
-**Memory:** 19.2 MB (beats 54.48%)  
-**Submitted:** 2026-12-16T15:11:22.860Z  
+**Runtime:** 21 ms (beats 14.02%)  
+**Memory:** 19.7 MB (beats 5.47%)  
+**Submitted:** 2026-12-31T04:21:56.538Z  
 
 ```py
 class Solution:
