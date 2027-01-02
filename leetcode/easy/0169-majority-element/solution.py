@@ -11,13 +11,5 @@ class Solution:
                 cnt+=1
             else:
                 cnt-=1
+        return el
         
-        cnt1=0
-        for i in range(n):
-            if el==nums[i]:
-                cnt1+=1
-        
-        if cnt1>n//2:
-            return el
-        
-        return -1
