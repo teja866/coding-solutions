@@ -44,21 +44,20 @@ Output: 2
 ## Solution
 
 **Language:** Python  
-**Runtime:** 14 ms (beats 43.87%)  
-**Memory:** 21.9 MB (beats 11.44%)  
-**Submitted:** 2027-01-02T17:53:12.303Z  
+**Runtime:** 12 ms (beats 50.21%)  
+**Memory:** 21.6 MB (beats 11.44%)  
+**Submitted:** 2027-01-02T17:54:01.375Z  
 
 ```py
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
-        n=len(nums)
         cnt=0
         el=0
-        for i in range(n):
+        for num in nums:
             if cnt==0:
-                el=nums[i]
+                el=num
                 cnt+=1
-            elif el==nums[i]:
+            elif el==num:
                 cnt+=1
             else:
                 cnt-=1
