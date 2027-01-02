@@ -44,9 +44,9 @@ Output: 2
 ## Solution
 
 **Language:** Python  
-**Runtime:** 24 ms (beats 19.22%)  
-**Memory:** 21.7 MB (beats 11.44%)  
-**Submitted:** 2027-01-02T17:51:21.904Z  
+**Runtime:** 14 ms (beats 43.87%)  
+**Memory:** 21.9 MB (beats 11.44%)  
+**Submitted:** 2027-01-02T17:53:12.303Z  
 
 ```py
 class Solution:
@@ -62,17 +62,8 @@ class Solution:
                 cnt+=1
             else:
                 cnt-=1
+        return el
         
-        cnt1=0
-        for i in range(n):
-            if el==nums[i]:
-                cnt1+=1
-        
-        if cnt1>n//2:
-            return el
-        
-        return -1
-
 ```
 
 ---
